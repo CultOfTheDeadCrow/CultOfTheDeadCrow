@@ -2,7 +2,7 @@
 
 Java for a living, C# + Godot for fun (and profit ofc).
 
-Most of my side projects lately are local LLM tools, sandboxes for AI agents, small apps my family actually uses, and addons for WoW roleplay.
+Most of my side projects lately are local LLM tools, sandboxes for AI agents, small apps my family actually uses, and fun tools for my TTRPG group.
 
 #### Projects
 
