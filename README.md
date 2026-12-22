@@ -17,4 +17,4 @@ Most of my side projects lately are local LLM tools, sandboxes for AI agents, sm
 
 `Java` · `TypeScript` · `Python` · `C#` · `Rust` · `Go` · `Lua` · `Godot` · `React` · `Vue` · `Docker` · `Linux`
 
-When I'm not coding: cycling, games, vegan food and the misery index.
+When I'm not coding: cycling, games, vegan food and misery index.
