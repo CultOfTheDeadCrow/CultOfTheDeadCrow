@@ -1,6 +1,6 @@
 ### Hi, I'm Jonathan
 
-Consultant in Hamburg. Java for a living, C# + Godot for fun (and profit ofc).
+Java for a living, C# + Godot for fun (and profit ofc).
 
 Most of my side projects lately are local LLM tools, sandboxes for AI agents, small apps my family actually uses, and addons for WoW roleplay.
 
